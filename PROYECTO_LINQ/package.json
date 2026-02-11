@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "start-game": "dotnet run --project ./APP/APP.csproj",
+    "start-level1": "dotnet run --project ./APP/APP.csproj -- lvl01",
+    "start-level2": "dotnet run --project ./APP/APP.csproj -- lvl02",
+    "start-level3": "dotnet run --project ./APP/APP.csproj -- lvl03"
+  }
+}

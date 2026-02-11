@@ -1,0 +1,4 @@
+C:\Users\Usuario\Desktop\PROYECTO_LINQ\obj\Debug\net9.0\APP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\PROYECTO_LINQ\obj\Debug\net9.0\APP.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\PROYECTO_LINQ\obj\Debug\net9.0\APP.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\PROYECTO_LINQ\obj\Debug\net9.0\APP.csproj.CoreCompileInputs.cache

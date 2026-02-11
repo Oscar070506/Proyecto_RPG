@@ -1,0 +1,17 @@
+{
+  "Weapons": [
+    { "Name": "Daga Oxidada", "Damage": 10, "Cost": 10 },
+    { "Name": "Espada Corta", "Damage": 30, "Cost": 15 },
+    { "Name": "Hacha Pesada", "Damage": 75, "Cost": 20 }
+  ],
+  "Armors": [
+    { "Name": "Chaleco de Cuero", "HealthBonus": 50, "Cost": 10 },
+    { "Name": "Cota Ligera", "HealthBonus": 150, "Cost": 15 },
+    { "Name": "Armadura de Hierro", "HealthBonus": 300, "Cost": 20 }
+  ],
+  "Potions": [
+    {"Name": "Poción de Vida", "HealthRecovered": 20, "Cost": 5},
+    {"Name": "Poción de Vida +", "HealthRecovered": 50, "Cost": 10},
+    {"Name": "Poción de Vida ++", "HealthRecovered": 75, "Cost": 15}
+  ]
+}

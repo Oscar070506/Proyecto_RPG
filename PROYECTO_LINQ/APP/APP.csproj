@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Game/main.cs" />
+    <Compile Include="Game/GameManager/GameManager.cs" />
+    <Compile Include="Game/BaseDeDatos/Model/Model.cs" />
+    <Compile Include="Game/BaseDeDatos/**/*.cs" />
+    <Compile Include="Game/Mechanics/**/*.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="Game\BaseDeDatos\**\*.json" CopyToOutputDirectory="Always" />
+    <None Include="Game\Shop\*.json" CopyToOutputDirectory="Always" />
+  </ItemGroup>
+
+</Project>
